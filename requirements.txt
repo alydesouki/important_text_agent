@@ -1,0 +1,9 @@
+langchain
+langgraph
+openai
+python-docx
+pdfplumber
+langdetect
+spacy
+scikit-learn
+numpy
